@@ -20,7 +20,7 @@ Projekti eesmärk on analüüsida UrbanStyle'i müügi-, kliendi-, toote- ja tur
 ### Individuaalsed töökaustad
 
 - Maarja Valmas – [GitHubi link]
-- Marleen Aavere – [GitHubi link]
+- Marleen Aavere – [[GitHubi link]](https://github.com/marleen-aavere/daca-portfolio/blob/main/week-3/team_sales_analytics.md)
 - Marje Piirisild – [GitHubi link]
 - Sigrid Nieländer – [GitHubi link](https://github.com/15sigrid/data-analyst-portfolio/tree/main/week-3)
 
@@ -58,7 +58,25 @@ Analüüsis kasutati SQL-päringuid ning järgmisi meetodeid:
 
 ### Roll B – Kliendid ilma ostudeta
 
-[Lisada analüüsi kokkuvõte.]
+Analüüsisin klientide ja müügi tabeleid LEFT JOIN-iga, et tuvastada kliendid, kes on registreerunud, kuid pole kunagi ostnud.
+
+Peamised leiud
+
+  - 599 klienti 3150-st (19%) pole kunagi ostnud ehk iga viies klient.
+  - 72% kadunud klientidest elab Tallinnas (231), Tartus (133) ja Pärnus (70).
+  - Registreerimiskuu järgi vaadatuna kasvas ostudeta klientide arv 2024. aastal järsult: haripunkt oli detsembris 2024 ja jaanuaris 2025 (53 klienti kuus), kui 2023.       aasta kuukeskmine oli 7.
+  - Kadunud klientidest 39% on ilma lojaalsustasemeta, 35% bronze-, 18% silver- ja 7% gold-tasemel. 44 gold-taseme klienti pole kordagi midagi ostnud.
+
+Teostatud analüüs
+  - Ühendasin tabelid customers LEFT JOIN sales ja filtreerisin WHERE sale_id IS NULL, et jääksid alles ainult ostudeta kliendid.
+  - Võrdlesin kadunud ja aktiivseid kliente (599 vs 2551).
+  - Jaotasin kadunud kliendid linnade, lojaalsustaseme ja registreerimiskuu järgi.
+
+Tulemused
+Ostudeta kliendid on koondunud suurimatesse linnadesse ja nende arv kasvas 2024. aasta lõpus järsult. Osa neist registreerus alles hiljuti ja nad võivad veel osta       (38% kadunutest registreerus viimase viie kuu jooksul), seega ei ole kõik 599 klienti kindlasti kaotatud. 
+
+Soovitused
+Kontrollida, kuidas lojaalsustasemeid antakse, sest gold-tase peaks tähendama aktiivset klienti. Selgitada välja, mis tõi 2024. aasta lõpus palju registreerujaid, kes pole siiani ostnud, ja miks nad ostuni ei jõudnud. Puhastada kliendiandmed (duplikaadid, tühikud ja tähesuurus nimedes), et andmed ei oleks moonutatud.
 
 ### Roll C – Toodete ja inventuuri analüüs
 
