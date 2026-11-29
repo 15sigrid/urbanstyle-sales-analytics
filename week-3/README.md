@@ -20,8 +20,8 @@ Projekti eesmärk on analüüsida UrbanStyle'i müügi-, kliendi-, toote- ja tur
 ### Individuaalsed töökaustad
 
 - Maarja Valmas – [GitHubi link]
-- Marleen Aavere – [[GitHubi link]](https://github.com/marleen-aavere/daca-portfolio/blob/main/week-3/team_sales_analytics.md)
-- Marje Piirisild – [GitHubi link]
+- Marleen Aavere – https://github.com/marleen-aavere/daca-portfolio/blob/main/week-3/team_sales_analytics.md
+- Marje Piirisild – https://github.com/marjep1/daca-portfolio/tree/main/portfolio/week-3/Team
 - Sigrid Nieländer – [GitHubi link](https://github.com/15sigrid/data-analyst-portfolio/tree/main/week-3)
 
 ## 4. Kasutatud andmetabelid
