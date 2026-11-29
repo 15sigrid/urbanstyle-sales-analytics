@@ -22,7 +22,7 @@ Projekti eesmärk on analüüsida UrbanStyle'i müügi-, kliendi-, toote- ja tur
 - Maarja Valmas – [GitHubi link]
 - Marleen Aavere – [GitHubi link]
 - Marje Piirisild – [GitHubi link]
-- Sigrid Nieländer – [GitHubi link]
+- Sigrid Nieländer – [GitHubi link](https://github.com/15sigrid/data-analyst-portfolio/tree/main/week-3)
 
 ## 4. Kasutatud andmetabelid
 
@@ -83,7 +83,25 @@ Analüüsis kasutati SQL-päringuid ning järgmisi meetodeid:
 
 ### Roll D – Turunduskanalid ja müük
 
-[Lisada analüüsi kokkuvõte.]
+**Eesmärk:** Ühendasin `sales`-, `customers`- ja `products`-tabelid ning analüüsisin, millised müügikanalid (pood ja online) toovad enim müüki, millised kliendid neid kasutavad ja kuidas kanalid erinevad linnade, tootekategooriate ja kaupluste lõikes.
+
+**Analüüsi tulemused:**
+
+1. **Kanalite võrdlus:** poekanal moodustab 65% kogumüügist (1 902 430 €, 6 656 ostu, 2 278 klienti); online 35% (1 006 748 €, 3 462 ostu, 1 706 klienti). Vähemalt 834 klienti ostab mõlemast kanalist.
+2. **Müük per klient (ilma külalisostudeta):** poes 752 €, online'is 533 €.
+3. **Ühe ostu keskmine summa:** kõigis kolmes kaupluses ja online-kanalis sarnane, ~273–291 €. Poes tehakse aga peaaegu kaks korda rohkem oste (6 656 vs 3 462) – poest ostetakse sagedamini.
+4. **Linnad (kliendi elukoht):** kõigi 12 linna kliendid ostavad poest ~1,5–2× rohkem kui online'ist.
+5. **Kategooriad:** kõige kallim keskmine ost on mõlemas kanalis jalanõudel (online 394 €, pood 372 €).
+6. **Külalisostud:** 988 ostu (~10%) on tehtud ilma kliendikontota – need jäävad INNER JOIN-is välja ega ole turunduses sihitavad.
+7. **Kauplused (edasijõudnute tase):** Tallinn 3 801, Tartu 1 797, Pärnu 1 058 ostu – Tallinnas 3,6× rohkem kui Pärnus. Online-ostud ei ole kauplustega seotud (`store_location` = NULL).
+
+**Ärilised järeldused ja soovitused:**
+
+- Müügi kasv tuleb ostude arvust, mitte ostu suurusest – turunduse eesmärk on suurendada ostusagedust ja ostjate arvu.
+- Suunata turundus klientide tagasivõitmisele ja online-kanali osakaalu suurendamisele (online-müük on poemüügist peaaegu poole väiksem: 1,01 vs 1,90 milj €).
+- Pärnu klientidele võiks testida online-kampaaniat, et näha, kas nende ostude arv kasvab.
+
+**Lisaleid:** Kontrollisin päringutega, et 12 müümata toodet on Nädal 2 duplikaattooted (ID 1351–1362) ja 599 kadunud kliendist vähemalt 146 on topeltprofiilid (sama e-post teise kliendi-ID all).
 
 ## 7. Ärilised soovitused
 
