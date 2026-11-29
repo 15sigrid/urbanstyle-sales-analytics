@@ -123,4 +123,5 @@ Kontrollida, kuidas lojaalsustasemeid antakse, sest gold-tase peaks tähendama a
 
 ## 7. Ärilised soovitused
 
-[Lisada kogu meeskonna analüüsi põhjal tehtud soovitused UrbanStyle'i juhtkonnale.]
+Suunata kampaania 453 eeldatavale ostuta kliendile ja tuua lojaalsusprogrammi 40% suurima müügiga kliente, kes on sellest hetkel väljas. 
+
