@@ -4,9 +4,7 @@
 Kristi Tamm (CEO) vajab juhatuse koosolekuks koondnumbreid: keskmine tellimusväärtus, top kategooriad ja müügitrendid. Anna Mets (Marketing Lead) koordineerib tööd, nii et iga domeen (müük, kliendid, inventuur, turundus) annab oma koondandmed. Seekord ei piisa lihtsast SELECT-ist, vaja on GROUP BY, HAVING ja CTE-dega ehitatud ärianalüüse.
 
 ## 2. Grupi esitlus
-Meeskonna koondraport (slide/doc): [link](#)
-
-Koondraport sisaldab Kristile TOP 5 koondnumbrit (müük, kliendid, inventuur, turundus ja kogu UrbanStyle'i koondnumber), suurimat üllatust, soovitust Annale ja puuduvaid andmeid.
+Meeskonna koondraport: [link](#)
 
 ## 3. Grupi liikmed ja tööjaotus
 
