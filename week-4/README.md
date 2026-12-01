@@ -1,0 +1,117 @@
+# UrbanStyle – SQL agregatsioon (Nädal 4)
+
+## 1. Projekti ülevaade
+Kristi Tamm (CEO) vajab juhatuse koosolekuks koondnumbreid: keskmine tellimusväärtus, top kategooriad ja müügitrendid. Anna Mets (Marketing Lead) koordineerib tööd, nii et iga domeen (müük, kliendid, inventuur, turundus) annab oma koondandmed. Seekord ei piisa lihtsast SELECT-ist, vaja on GROUP BY, HAVING ja CTE-dega ehitatud ärianalüüse.
+
+## 2. Grupi esitlus
+Meeskonna koondraport (slide/doc): [link](#)
+
+Koondraport sisaldab Kristile TOP 5 koondnumbrit (müük, kliendid, inventuur, turundus ja kogu UrbanStyle'i koondnumber), suurimat üllatust, soovitust Annale ja puuduvaid andmeid.
+
+## 3. Grupi liikmed ja tööjaotus
+
+| Grupi liige | Roll | Analüüsi teema |
+|-------------|------|----------------|
+| Sigrid Nieländer | Roll A | Müügi koondandmed |
+| Maarja Valmas | Roll B | Kliendigruppide analüüs |
+| Marleen Aavere | Roll C | Inventuuristatistika |
+| Marje Piirisild | Roll D | Turunduskampaaniate ROI |
+
+Individuaalsed töökaustad (`week-4/individual/week4_[domeen]_aggregation.sql`)
+- Sigrid Nieländer – [GitHubi link](#)
+- Maarja Valmas – [GitHubi link](#)
+- Marleen Aavere – [GitHubi link](#)
+- Marje Piirisild – [GitHubi link](#)
+
+## 4. Kasutatud andmetabelid
+- `sales` – müügikirjed (Roll A, B, C, D)
+- `products` – tooted (Roll A, C)
+- `customers` – kliendid (Roll B, D)
+- `web_logs` – veebilogi ja turunduskanalid (Roll D)
+
+## 5. Kasutatud meetodid
+Analüüsis kasutati SQL-päringuid ning järgmisi meetodeid:
+
+- `GROUP BY` andmete rühmitamiseks.
+- `HAVING` rühmitatud tulemuste filtreerimiseks.
+- `COUNT`, `SUM`, `AVG`, `MIN`, `MAX` andmete loendamiseks ja koondamiseks.
+- CTE (`WITH`) mitmeastmeliste päringute ehitamiseks.
+- Window functions (`LAG`, `ROW_NUMBER`, `RANK`) järjestuse ja kuust-kuusse muutuse arvutamiseks.
+- `CASE WHEN` klientide segmenteerimiseks ja kanalinimede puhastamiseks.
+- `JOIN` ja `LEFT JOIN` tabelite ühendamiseks.
+- `DATE_TRUNC` kuude kaupa rühmitamiseks.
+
+## 6. Peamised tulemused
+
+### Roll A – Müügi koondandmed
+**Eesmärk:** Koostada Kristile müügistatistika raport: kuu- ja kategooriapõhised koondnumbrid ning kuised trendid.
+
+**Analüüsi ülesanded:**
+- Müük kuude kaupa: tellimuste arv, kogukäive ja keskmine tellimusväärtus (`DATE_TRUNC('month', sale_date)`).
+- Müük kategooriate kaupa: `sales` ja `products` ühendamine, toodete arv, kogumüük, keskmine hind ja `HAVING` filter.
+- Kuised trendid CTE-ga: kuust-kuusse muutus (`LAG`) ja kasvu protsent.
+
+**Väljund:** 3 SQL päringut + kokkuvõtlik tabel (peamised leiud 3–5 lauses).
+
+**Analüüsi tulemused:** …
+
+**Ärilised järeldused ja soovitused:** …
+
+### Roll B – Kliendigruppide analüüs
+**Eesmärk:** Segmenteerida kliendid kulutuse järgi (VIP / Regular / Uus), leida TOP kliendid ja koostada kliendiprofiili kokkuvõte Annale.
+
+**Analüüsi ülesanded:**
+- Kliendigruppide analüüs CTE ja `CASE WHEN` abil (kliendi kogukulutus ja segment).
+- TOP 10 klienti: `GROUP BY`, `SUM(total_price)`, `HAVING` vähemalt 2 tellimust.
+- Segmentide koondstatistika: klientide arv, keskmine käive ja VIP-klientide arv linnade kaupa.
+- Edasijõudnute tase: kliendi järjestamine linnas (`RANK() OVER (PARTITION BY city ...)`).
+
+**Väljund:** 3 SQL päringut + kokkuvõtlik tabel (segmentide jaotus + peamised leiud).
+
+**Analüüsi tulemused:** …
+
+**Ärilised järeldused ja soovitused:** …
+
+### Roll C – Inventuuristatistika
+**Eesmärk:** Analüüsida tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leida probleemsed kategooriad.
+
+**Analüüsi ülesanded:**
+- Tootekategooriate koondandmed: toodete arv, keskmine, minimaalne ja maksimaalne hind.
+- Müüdud vs laos: `products` ja `sales` ühendamine, `SUM(quantity)`, keskmine müüdud kogus toote kohta ja `HAVING` filter.
+- Toodete järjestus kategooria sees: `ROW_NUMBER() OVER (PARTITION BY category ORDER BY retail_price DESC)`.
+- Edasijõudnute tase: TOP 3 toodet igas kategoorias ja nende müügi jaotus.
+
+**Väljund:** 3 SQL päringut + kokkuvõtlik tabel (kategooriate raport + soovitused).
+
+**Analüüsi tulemused:** …
+
+**Ärilised järeldused ja soovitused:** …
+
+### Roll D – Turunduskampaaniate ROI
+**Eesmärk:** Analüüsida turunduskanalite efektiivsust (klientide arv, käive ja keskmine tellimusväärtus kanali kaupa) ning koostada Kristile esitluse koondnumbrid.
+
+**Analüüsi ülesanded:**
+- Turunduskanalite koondandmed: `sales`, `customers` ja `web_logs` ühendamine. Kanalinimed on andmetes mitmes kirjapildis (nt `google_organic`, `google organic`, `Google`), seetõttu need puhastati ja koondati (`LOWER(TRIM())` + `CASE WHEN`).
+- Kanali efektiivsus CTE-ga: kanali kogumüük, unikaalsed kliendid ja müük kliendi kohta.
+- Kampaaniate kuised trendid: kanal ja kuu kaupa, `HAVING` filter, kuust-kuusse muutus (`LAG`).
+
+**Märkused:**
+- Veebilogi ei seo külastust konkreetse ostuga (`sales`-is pole `session_id`-d ja `web_logs`-is pole `sale_id`-d), seega on käibe omistamine kanalile analüütiku otsus, mitte andmetest loetav fakt.
+- Veebilogi koondati enne ühendamist üheks reaks kliendi kohta, sest vastasel juhul korrutab `JOIN` käibe mitu korda. Kontroll: tulemuse kogukäive peab võrduma `SELECT SUM(total_price) FROM sales`.
+- Kliendid, kes puutusid mitut kanalit, on eraldi rühmas „mitu kanalit“, ja müügid, mida ei saa kanalile omistada, on rühmas „veebilogis puudub“.
+
+**Väljund:** 3 SQL päringut + Kristi esitluse koondnumbrid (3–5 peamist numbrit).
+
+**Analüüsi tulemused:** …
+
+**Ärilised järeldused ja soovitused:** …
+
+## 7. Ärilised soovitused
+**Soovitus Annale (ja Kristile):** …
+
+**Suurim üllatus:** …
+
+**Puuduvad andmed:** …
+
+## 8. AI kasutamine
+[1–2 lauset, kuidas AI aitas sel nädalal. Nt: „Kasutasin Claude'i CTE päringu debug'imiseks. AI leidis puuduva GROUP BY klausli.“]
