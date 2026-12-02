@@ -81,9 +81,19 @@ Analüüsis kasutati SQL-päringuid ning järgmisi meetodeid:
 
 **Väljund:** 3 SQL päringut + kokkuvõtlik tabel (kategooriate raport + soovitused).
 
-**Analüüsi tulemused:** …
+**Analüüsi tulemused:**
+- 12 toodet 362-st (3%) on duplikaadid (sama nimi ja hind, product_id 1351–1362). Unikaalseid tooteid on 350: meesteriided 81, jalanõud 71, lasteriided 68, naisteriided 68 ja aksessuaarid 62.
+- Kõiki 350 unikaalset toodet on vähemalt kord müüdud. Esialgsed "müümata tooted" olid duplikaadid, mille müük oli 0.
+- Müüdi kokku 18 379 ühikut. Enim müüsid meesteriided (4 121 ühikut) ja vähim aksessuaarid (3 231 ühikut).
+- Käibe liider on jalanõud (774 034,75 €, 26,6%), millele järgnevad meesteriided (749 798,72 €) ja naisteriided (686 464,24 €). Lasteriided on käibes viimased (305 844,45 €, 10,5%). Jalanõud ületavad meesteriided käibes, kuigi müüdi vähem ühikuid, sest ühiku keskmine hind on kõrgem (207 € vs 182 €).
+- Keskmine müük toote kohta on kõigil kategooriatel peaaegu sama (50,88–54,21 ühikut), seega kategooriate vahed tulevad peamiselt toodete arvust.
+- Igas kategoorias moodustab TOP 3 toodet vaid 5–7% kategooria müügist ja TOP 1 ning TOP 3 vahe on 1–8 ühikut. Enimmüüdud toode on jalanõude "Moodne seemisnahkne oxfordid" (83 ühikut).
 
-**Ärilised järeldused ja soovitused:** …
+**Tulemused:**
+Esialgne järeldus, et osa tooteid ei müü, oli eksitav ja tulenes andmekvaliteedi probleemist. Pärast duplikaatide välja filtreerimist on kategooriate müük ühtlane ja ükski kategooria ei jää toote kohta märgatavalt maha. Kolm suurimat kategooriat (jalanõud, meesteriided ja naisteriided) annavad kokku 76% käibest. Lasteriided on ühikutes kolmandad, aga käibes viimased madala keskmise hinna tõttu (83 € ühiku kohta).
+
+**Soovitused:**
+Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja (product_id < 1351) ja lisada unikaalsuse kontroll. Prioritiseerida laoseisu ja turundust jalanõudele ja meesteriietele, sest need annavad üle poole käibest (52%). Kaaluda lasteriiete hinnapoliitikat (müügimaht korralik, käive väike). Kuna ükski toode ei domineeri, jälgida laoseisu kogu kategooria tasandil, mitte üksikute toodete põhjal.
 
 ### Roll D – Turunduskampaaniate ROI
 **Eesmärk:** Analüüsida turunduskanalite efektiivsust (klientide arv, käive ja keskmine tellimusväärtus kanali kaupa) ning koostada Kristile esitluse koondnumbrid.
