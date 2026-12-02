@@ -37,7 +37,7 @@ Peamine failide ja koodide jagamise keskkond on GitHub, vajadusel kasutame ka Go
 
 Rollid liiguvad igal nädalal ühe koha võrra edasi: A → B → C → D → A.
 
-| Nädal | A | B | C | D |
+| Nädal | A + presentatsioon | B | C + Github | D |
 |---|---|---|---|---|
 | 0, 4, 8 | Sigrid Nieländer | Maarja Valmas | Marleen Aavere | Marje Piirisild |
 | 1, 5, 9 | Marje Piirisild | Sigrid Nieländer | Maarja Valmas | Marleen Aavere |
