@@ -234,3 +234,4 @@ Seega kirjeldavad analüüsi tulemused turunduskanalitega seotud müügitulu ja 
 
 ## 8. AI kasutamine
 [1–2 lauset, kuidas AI aitas sel nädalal. Nt: „Kasutasin Claude'i CTE päringu debug'imiseks. AI leidis puuduva GROUP BY klausli.“]
+ChatGPT abistas SQL-päringute koostamisel ja kontrollimisel, andmete analüüsimisel ning tulemuste tõlgendamisel, järelduste sõnastamisel ja turundussoovituste väljatöötamisel.
