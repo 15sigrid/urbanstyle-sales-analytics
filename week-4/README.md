@@ -96,7 +96,6 @@ Esialgne järeldus, et osa tooteid ei müü, oli eksitav ja tulenes andmekvalite
 Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja (product_id < 1351) ja lisada unikaalsuse kontroll. Prioritiseerida laoseisu ja turundust jalanõudele ja meesteriietele, sest need annavad üle poole käibest (52%). Kaaluda lasteriiete hinnapoliitikat (müügimaht korralik, käive väike). Kuna ükski toode ei domineeri, jälgida laoseisu kogu kategooria tasandil, mitte üksikute toodete põhjal.
 
 ### Roll D – Turunduskampaaniate ROI
-# Roll D – Turunduskanalite analüüs
 
 Rolli D eesmärk oli analüüsida UrbanStyle'i müügitulemusi turunduskanalite lõikes ning hinnata, kuidas erinevad kanalid on seotud klientide ostukäitumise ja müügituluga.
 
