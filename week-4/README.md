@@ -96,81 +96,135 @@ Esialgne järeldus, et osa tooteid ei müü, oli eksitav ja tulenes andmekvalite
 Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja (product_id < 1351) ja lisada unikaalsuse kontroll. Prioritiseerida laoseisu ja turundust jalanõudele ja meesteriietele, sest need annavad üle poole käibest (52%). Kaaluda lasteriiete hinnapoliitikat (müügimaht korralik, käive väike). Kuna ükski toode ei domineeri, jälgida laoseisu kogu kategooria tasandil, mitte üksikute toodete põhjal.
 
 ### Roll D – Turunduskampaaniate ROI
-**Eesmärk:** Analüüsida turunduskanalite efektiivsust (klientide arv, käive ja keskmine tellimusväärtus kanali kaupa) ning koostada Kristile esitluse koondnumbrid.
+# Roll D – Turunduskanalite analüüs
 
-**Analüüsi ülesanded:**
-- Turunduskanalite koondandmed: `sales`, `customers` ja `web_logs` ühendamine. Kanalinimed on andmetes mitmes kirjapildis (nt `google_organic`, `google organic`, `Google`), seetõttu need puhastati ja koondati (`LOWER(TRIM())` + `CASE WHEN`).
-- Kanali efektiivsus CTE-ga: kanali kogumüük, unikaalsed kliendid ja müük kliendi kohta.
-- Kampaaniate kuised trendid: kanal ja kuu kaupa, `HAVING` filter, kuust-kuusse muutus (`LAG`).
+Rolli D eesmärk oli analüüsida UrbanStyle'i müügitulemusi turunduskanalite lõikes ning hinnata, kuidas erinevad kanalid on seotud klientide ostukäitumise ja müügituluga.
 
-**Märkused:**
-- Veebilogi ei seo külastust konkreetse ostuga (`sales`-is pole `session_id`-d ja `web_logs`-is pole `sale_id`-d), seega on käibe omistamine kanalile analüütiku otsus, mitte andmetest loetav fakt.
-- Veebilogi koondati enne ühendamist üheks reaks kliendi kohta, sest vastasel juhul korrutab `JOIN` käibe mitu korda. Kontroll: tulemuse kogukäive peab võrduma `SELECT SUM(total_price) FROM sales`.
-- Kliendid, kes puutusid mitut kanalit, on eraldi rühmas „mitu kanalit“, ja müügid, mida ei saa kanalile omistada, on rühmas „veebilogis puudub“.
+Analüüsi käigus uuriti:
+- milliste turunduskanalitega on seotud suurim müügitulu;
+- kui palju kliente ja müügikirjeid on iga kanaliga seotud;
+- milline on kanalite keskmine müügikirje väärtus;
+- kuidas muutusid turunduskanalite müügitulemused 2023. ja 2024. aastal;
+- kui suur osa müügitulust on seotud mitme turunduskanaliga või juhtudega, kus turunduskanalit ei olnud võimalik tuvastada.
 
-**Väljund:** 3 SQL päringut + Kristi esitluse koondnumbrid (3–5 peamist numbrit).
+## 2. Andmed ja analüüsiperiood
 
-**Analüüsi tulemused:**
+Analüüsis kasutati järgmisi andmetabeleid:
 
-4.1. Müügitulu kanalite lõikes
+- **sales** – müügiandmed, sealhulgas müügikuupäev, klient, müügisumma ja müügikanal;
+- **customers** – klientide andmed;
+- **web_logs** – klientide veebikäitumise ja liikluse allikate andmed.
 
-Kogu analüüsiperioodi müügitulu oli 2 700 116,92 eurot.
+Analüüsi periood oli **01.01.2023–31.12.2024**.
+
+Müügiandmed ühendati klientide ja veebilogide infoga, et analüüsida klientide seost turunduskanalitega.
+
+## 3. Andmete töötlemine ja metoodika
+
+Veebilogides esinesid turunduskanalite nimetused erineval kujul. Analüüsi võrreldavuse tagamiseks koondati samale kanalile viitavad nimetused ühtseks kategooriaks.
+
+Kasutatud kanalite korrastamise reeglid:
+
+| Algne väärtus | Ühtlustatud kanal |
+|---|---|
+| google, google_ads | google_ads |
+| google organic, google_organic | google_organic |
+| fb, facebook, facebook ads, facebook_ads, fb_ads | facebook |
+| ig, instagram, instagram_ads, ig_ads | instagram |
+| email_campaign | email |
+
+Muud kanalite nimetused säilitati pärast tühikute eemaldamist ja väiketähtedeks muutmist.
+
+Klientide liigitamisel kasutati järgmisi reegleid:
+- **Üks kanal** – kliendi veebilogides esines üks tuvastatav turunduskanal.
+- **Mitu kanalit** – kliendi veebilogides esines rohkem kui üks erinev turunduskanal.
+- **Veebilogi puudub** – kliendile ei olnud võimalik veebilogide põhjal turunduskanalit tuvastada.
+
+Müügiandmeid analüüsiti kliendi tasemel kanalite kategooriate alusel. Välditi müügiandmete otsest ühendamist mitme veebilogide reaga, sest see oleks võinud müügikirjeid dubleerida ja müügitulu valesti suurendada.
+
+## 4. Peamised analüüsitulemused
+
+### 4.1. Müügitulu kanalite lõikes
+
+Kogu analüüsiperioodi müügitulu oli **2 700 116,92 eurot**.
+
 Suurima müügituluga kategooria oli „Mitu kanalit”, mille müügitulu ulatus 2 022 777,45 euroni. See moodustas ligikaudu 74,9% kogu müügitulust.
+
 „Veebilogi puudub” kategooria müügitulu oli 359 428,50 eurot ehk ligikaudu 13,3% kogu müügitulust.
+
 See näitab, et suur osa müügitulust oli seotud klientidega, kelle ostuteekonnas esines mitu turunduskanalit, või klientidega, kelle puhul ei olnud võimalik kanalit tuvastada.
 
-4.2. Keskmine müügikirje väärtus
+### 4.2. Keskmine müügikirje väärtus
+
 Kogu perioodi keskmised müügikirje väärtused kanalite lõikes:
 
-Turunduskanal       Keskmine müügikirje väärtus
-Email               312,34 €
-Google Ads          306,39 €
-Google Organic      303,19 €
-Instagram           294,49 €
-Direct              289,45 €
-Veebilogi puudub    288,23 €
-Mitu kanalit        285,90 €
-TikTok              283,87 €
-Facebook            283,34 €
+| Turunduskanal | Keskmine müügikirje väärtus |
+|---|---:|
+| Email | 312,34 € |
+| Google Ads | 306,39 € |
+| Google Organic | 303,19 € |
+| Instagram | 294,49 € |
+| Direct | 289,45 € |
+| Veebilogi puudub | 288,23 € |
+| Mitu kanalit | 285,90 € |
+| TikTok | 283,87 € |
+| Facebook | 283,34 € |
 
 Kõrgeim keskmine müügikirje väärtus oli Emaili kanalil, millele järgnesid Google Ads ja Google Organic.
-Märkus: tegemist on keskmise müügikirje väärtusega (AVG(total_price)), mitte tingimata keskmise tellimuse väärtusega.
 
-4.3. Kanalite müügitulemuste muutus 2024. aastal
-2024 aasta müügitulu võrreldes 2023. aastaga:
+Märkus: tegemist on keskmise müügikirje väärtusega (`AVG(total_price)`), mitte tingimata keskmise tellimuse väärtusega.
 
-Turunduskanal        Müügitulu muutus
-Google Ads          +150,4%
-Instagram           +104,1%
-Veebilogi puudub     +28,9%
-Facebook             +27,0%
-Mitu kanalit         +17,3%
-Google Organic       +10,7%
-Direct                +1,6%
-TikTok               −10,1%
-Email                −25,5%
+### 4.3. Kanalite müügitulemuste muutus 2024. aastal
+
+2024. aasta müügitulu võrreldes 2023. aastaga:
+
+| Turunduskanal | Müügitulu muutus |
+|---|---:|
+| Google Ads | +150,4% |
+| Instagram | +104,1% |
+| Veebilogi puudub | +28,9% |
+| Facebook | +27,0% |
+| Mitu kanalit | +17,3% |
+| Google Organic | +10,7% |
+| Direct | +1,6% |
+| TikTok | −10,1% |
+| Email | −25,5% |
 
 Kõige kiiremini kasvas Google Adsi ja Instagrami müügitulu. Samal ajal vähenes Emaili ja TikToki kanalitega seotud müügitulu.
 
-4.4. Ettevõtte müügitulu üldine muutus
+### 4.4. Ettevõtte müügitulu üldine muutus
 
-Näitaja             2023             2024
-Müügitulu           1 234 758,90 €    1 470 358,02 €
-Müügikirjete arv        4 274             5 137
+| Näitaja | 2023 | 2024 |
+|---|---:|---:|
+| Müügitulu | 1 234 758,90 € | 1 470 358,02 € |
+| Müügikirjete arv | 4 274 | 5 137 |
 
 2024. aastal kasvas ettevõtte müügitulu võrreldes 2023. aastaga 235 599,12 euro võrra ehk 19,1%.
 
-**Ärilised järeldused ja soovitused:**
+## 5. Järeldused ja soovitused
 
-- Google Ads ja Instagram: nende kanalite müügitulu kasvas 2024. aastal kõige kiiremini. Soovitatav on analüüsida kasvu põhjuseid ja hinnata võimalusi edukate turundustegevuste laiendamiseks.
+Analüüsi põhjal saab teha järgmised järeldused ja ettepanekud:
 
-- Mitme kanali koosmõju: ligikaudu 74,9% kogu müügitulust oli seotud klientidega, kelle veebilogides esines mitu kanalit. Soovitatav on uurida täpsemalt kanalite kombinatsioone ja klientide ostuteekonda.
+1. **Google Ads ja Instagram:** nende kanalite müügitulu kasvas 2024. aastal kõige kiiremini. Soovitatav on analüüsida kasvu põhjuseid ja hinnata võimalusi edukate turundustegevuste laiendamiseks.
 
-- Emaili turundus: Emaili kanaliga seotud müügitulu vähenes 2024. aastal 25,5%. Soovitatav on analüüsida languse põhjuseid ja hinnata e-posti kampaaniate tulemuslikkust.
+2. **Mitme kanali koosmõju:** ligikaudu 74,9% kogu müügitulust oli seotud klientidega, kelle veebilogides esines mitu kanalit. Soovitatav on uurida täpsemalt kanalite kombinatsioone ja klientide ostuteekonda.
 
-- Turunduskanalite jälgitavus: 13,3% kogu müügitulust oli seotud klientidega, kelle puhul ei olnud võimalik veebilogide põhjal turunduskanalit tuvastada. Soovitatav on parandada veebiliikluse ja turunduskanalite andmete kogumist.
+3. **Emaili turundus:** Emaili kanaliga seotud müügitulu vähenes 2024. aastal 25,5%. Soovitatav on analüüsida languse põhjuseid ja hinnata e-posti kampaaniate tulemuslikkust.
 
-- Turunduse tasuvuse hindamine: tulevikus tuleks siduda turunduskampaaniate kulud müügitulemustega, et oleks võimalik arvutada kanalite tegelik tasuvus ja võrrelda turundusinvesteeringute efektiivsust.
+4. **Turunduskanalite jälgitavus:** 13,3% kogu müügitulust oli seotud klientidega, kelle puhul ei olnud võimalik veebilogide põhjal turunduskanalit tuvastada. Soovitatav on parandada veebiliikluse ja turunduskanalite andmete kogumist.
+
+5. **Turunduse tasuvuse hindamine:** tulevikus tuleks siduda turunduskampaaniate kulud müügitulemustega, et oleks võimalik arvutada kanalite tegelik tasuvus ja võrrelda turundusinvesteeringute efektiivsust.
+
+## 6. Analüüsi piirangud
+
+Analüüsis kasutatud andmed ei võimaldanud otseselt siduda iga ostu konkreetse turunduskampaania või reklaamiga. Klientide liigitamine põhines nende veebilogides tuvastatud kanalitel.
+
+Samuti puudusid analüüsis turundus- ja reklaamikulude andmed. Seetõttu ei olnud võimalik arvutada turunduskanalite ROI-d, ROAS-i ega kliendi hankimise kulu (CAC).
+
+„Mitu kanalit” kategooria näitab, et kliendi veebilogides esines mitu erinevat kanalit, kuid ei võimalda kindlaks teha, milline kanal ostu otseselt mõjutas.
+
+Seega kirjeldavad analüüsi tulemused turunduskanalitega seotud müügitulu ja klientide käitumist, mitte kanalite tegelikku kasumlikkust.
+
 
 ## 7. Ärilised soovitused
 **Soovitus Annale (ja Kristile):** …
