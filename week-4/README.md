@@ -106,7 +106,7 @@ Analüüsi käigus uuriti:
 - kuidas muutusid turunduskanalite müügitulemused 2023. ja 2024. aastal;
 - kui suur osa müügitulust on seotud mitme turunduskanaliga või juhtudega, kus turunduskanalit ei olnud võimalik tuvastada.
 
-## 2. Andmed ja analüüsiperiood
+#### 2. Andmed ja analüüsiperiood
 
 Analüüsis kasutati järgmisi andmetabeleid:
 
@@ -118,7 +118,7 @@ Analüüsi periood oli **01.01.2023–31.12.2024**.
 
 Müügiandmed ühendati klientide ja veebilogide infoga, et analüüsida klientide seost turunduskanalitega.
 
-## 3. Andmete töötlemine ja metoodika
+#### 3. Andmete töötlemine ja metoodika
 
 Veebilogides esinesid turunduskanalite nimetused erineval kujul. Analüüsi võrreldavuse tagamiseks koondati samale kanalile viitavad nimetused ühtseks kategooriaks.
 
@@ -141,9 +141,9 @@ Klientide liigitamisel kasutati järgmisi reegleid:
 
 Müügiandmeid analüüsiti kliendi tasemel kanalite kategooriate alusel. Välditi müügiandmete otsest ühendamist mitme veebilogide reaga, sest see oleks võinud müügikirjeid dubleerida ja müügitulu valesti suurendada.
 
-## 4. Peamised analüüsitulemused
+#### 4. Peamised analüüsitulemused
 
-### 4.1. Müügitulu kanalite lõikes
+#### 4.1. Müügitulu kanalite lõikes
 
 Kogu analüüsiperioodi müügitulu oli **2 700 116,92 eurot**.
 
@@ -153,7 +153,7 @@ Suurima müügituluga kategooria oli „Mitu kanalit”, mille müügitulu ulatu
 
 See näitab, et suur osa müügitulust oli seotud klientidega, kelle ostuteekonnas esines mitu turunduskanalit, või klientidega, kelle puhul ei olnud võimalik kanalit tuvastada.
 
-### 4.2. Keskmine müügikirje väärtus
+####4.2. Keskmine müügikirje väärtus
 
 Kogu perioodi keskmised müügikirje väärtused kanalite lõikes:
 
@@ -173,7 +173,7 @@ Kõrgeim keskmine müügikirje väärtus oli Emaili kanalil, millele järgnesid 
 
 Märkus: tegemist on keskmise müügikirje väärtusega (`AVG(total_price)`), mitte tingimata keskmise tellimuse väärtusega.
 
-### 4.3. Kanalite müügitulemuste muutus 2024. aastal
+#### 4.3. Kanalite müügitulemuste muutus 2024. aastal
 
 2024. aasta müügitulu võrreldes 2023. aastaga:
 
@@ -191,7 +191,7 @@ Märkus: tegemist on keskmise müügikirje väärtusega (`AVG(total_price)`), mi
 
 Kõige kiiremini kasvas Google Adsi ja Instagrami müügitulu. Samal ajal vähenes Emaili ja TikToki kanalitega seotud müügitulu.
 
-### 4.4. Ettevõtte müügitulu üldine muutus
+#### 4.4. Ettevõtte müügitulu üldine muutus
 
 | Näitaja | 2023 | 2024 |
 |---|---:|---:|
@@ -200,7 +200,7 @@ Kõige kiiremini kasvas Google Adsi ja Instagrami müügitulu. Samal ajal vähen
 
 2024. aastal kasvas ettevõtte müügitulu võrreldes 2023. aastaga 235 599,12 euro võrra ehk 19,1%.
 
-## 5. Järeldused ja soovitused
+### 5. Järeldused ja soovitused
 
 Analüüsi põhjal saab teha järgmised järeldused ja ettepanekud:
 
@@ -214,7 +214,7 @@ Analüüsi põhjal saab teha järgmised järeldused ja ettepanekud:
 
 5. **Turunduse tasuvuse hindamine:** tulevikus tuleks siduda turunduskampaaniate kulud müügitulemustega, et oleks võimalik arvutada kanalite tegelik tasuvus ja võrrelda turundusinvesteeringute efektiivsust.
 
-## 6. Analüüsi piirangud
+### 6. Analüüsi piirangud
 
 Analüüsis kasutatud andmed ei võimaldanud otseselt siduda iga ostu konkreetse turunduskampaania või reklaamiga. Klientide liigitamine põhines nende veebilogides tuvastatud kanalitel.
 
