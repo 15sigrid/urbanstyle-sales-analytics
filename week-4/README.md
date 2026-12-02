@@ -110,9 +110,67 @@ Eemaldada duplikaadid products tabelist või filtreerida need päringutes välja
 
 **Väljund:** 3 SQL päringut + Kristi esitluse koondnumbrid (3–5 peamist numbrit).
 
-**Analüüsi tulemused:** …
+**Analüüsi tulemused:**
 
-**Ärilised järeldused ja soovitused:** …
+4.1. Müügitulu kanalite lõikes
+
+Kogu analüüsiperioodi müügitulu oli 2 700 116,92 eurot.
+Suurima müügituluga kategooria oli „Mitu kanalit”, mille müügitulu ulatus 2 022 777,45 euroni. See moodustas ligikaudu 74,9% kogu müügitulust.
+„Veebilogi puudub” kategooria müügitulu oli 359 428,50 eurot ehk ligikaudu 13,3% kogu müügitulust.
+See näitab, et suur osa müügitulust oli seotud klientidega, kelle ostuteekonnas esines mitu turunduskanalit, või klientidega, kelle puhul ei olnud võimalik kanalit tuvastada.
+
+4.2. Keskmine müügikirje väärtus
+Kogu perioodi keskmised müügikirje väärtused kanalite lõikes:
+
+Turunduskanal       Keskmine müügikirje väärtus
+Email               312,34 €
+Google Ads          306,39 €
+Google Organic      303,19 €
+Instagram           294,49 €
+Direct              289,45 €
+Veebilogi puudub    288,23 €
+Mitu kanalit        285,90 €
+TikTok              283,87 €
+Facebook            283,34 €
+
+Kõrgeim keskmine müügikirje väärtus oli Emaili kanalil, millele järgnesid Google Ads ja Google Organic.
+Märkus: tegemist on keskmise müügikirje väärtusega (AVG(total_price)), mitte tingimata keskmise tellimuse väärtusega.
+
+4.3. Kanalite müügitulemuste muutus 2024. aastal
+2024 aasta müügitulu võrreldes 2023. aastaga:
+
+Turunduskanal        Müügitulu muutus
+Google Ads          +150,4%
+Instagram           +104,1%
+Veebilogi puudub     +28,9%
+Facebook             +27,0%
+Mitu kanalit         +17,3%
+Google Organic       +10,7%
+Direct                +1,6%
+TikTok               −10,1%
+Email                −25,5%
+
+Kõige kiiremini kasvas Google Adsi ja Instagrami müügitulu. Samal ajal vähenes Emaili ja TikToki kanalitega seotud müügitulu.
+
+4.4. Ettevõtte müügitulu üldine muutus
+
+Näitaja             2023             2024
+Müügitulu           1 234 758,90 €    1 470 358,02 €
+Müügikirjete arv        4 274             5 137
+
+2024. aastal kasvas ettevõtte müügitulu võrreldes 2023. aastaga 235 599,12 euro võrra ehk 19,1%.
+
+**Ärilised järeldused ja soovitused:**
+
+- Google Ads ja Instagram: nende kanalite müügitulu kasvas 2024. aastal kõige kiiremini. Soovitatav on analüüsida kasvu põhjuseid ja hinnata võimalusi edukate turundustegevuste laiendamiseks.
+
+- Mitme kanali koosmõju: ligikaudu 74,9% kogu müügitulust oli seotud klientidega, kelle veebilogides esines mitu kanalit. Soovitatav on uurida täpsemalt kanalite kombinatsioone ja klientide ostuteekonda.
+
+- Emaili turundus: Emaili kanaliga seotud müügitulu vähenes 2024. aastal 25,5%. Soovitatav on analüüsida languse põhjuseid ja hinnata e-posti kampaaniate tulemuslikkust.
+
+- Turunduskanalite jälgitavus: 13,3% kogu müügitulust oli seotud klientidega, kelle puhul ei olnud võimalik veebilogide põhjal turunduskanalit tuvastada. Soovitatav on parandada veebiliikluse ja turunduskanalite andmete kogumist.
+
+- Turunduse tasuvuse hindamine: tulevikus tuleks siduda turunduskampaaniate kulud müügitulemustega, et oleks võimalik arvutada kanalite tegelik tasuvus ja võrrelda turundusinvesteeringute efektiivsust.
 
 ## 7. Ärilised soovitused
 **Soovitus Annale (ja Kristile):** …
