@@ -19,7 +19,7 @@ Individuaalsed töökaustad (`week-4/individual/week4_[domeen]_aggregation.sql`)
 - Sigrid Nieländer – [GitHubi link](#)
 - Maarja Valmas – [GitHubi link](#)
 - Marleen Aavere – [GitHubi link](https://github.com/marleen-aavere/daca-portfolio/blob/main/week-4/team_sales_analytics.md)
-- Marje Piirisild – [GitHubi link](#)
+- Marje Piirisild – [GitHubi link](https://github.com/marjep1/daca-portfolio/tree/main/portfolio/week-4/Team)
 
 ## 4. Kasutatud andmetabelid
 - `sales` – müügikirjed (Roll A, B, C, D)
@@ -153,7 +153,7 @@ Suurima müügituluga kategooria oli „Mitu kanalit”, mille müügitulu ulatu
 
 See näitab, et suur osa müügitulust oli seotud klientidega, kelle ostuteekonnas esines mitu turunduskanalit, või klientidega, kelle puhul ei olnud võimalik kanalit tuvastada.
 
-####4.2. Keskmine müügikirje väärtus
+#### 4.2. Keskmine müügikirje väärtus
 
 Kogu perioodi keskmised müügikirje väärtused kanalite lõikes:
 
@@ -200,7 +200,7 @@ Kõige kiiremini kasvas Google Adsi ja Instagrami müügitulu. Samal ajal vähen
 
 2024. aastal kasvas ettevõtte müügitulu võrreldes 2023. aastaga 235 599,12 euro võrra ehk 19,1%.
 
-### 5. Järeldused ja soovitused
+#### 5. Järeldused ja soovitused
 
 Analüüsi põhjal saab teha järgmised järeldused ja ettepanekud:
 
@@ -214,7 +214,7 @@ Analüüsi põhjal saab teha järgmised järeldused ja ettepanekud:
 
 5. **Turunduse tasuvuse hindamine:** tulevikus tuleks siduda turunduskampaaniate kulud müügitulemustega, et oleks võimalik arvutada kanalite tegelik tasuvus ja võrrelda turundusinvesteeringute efektiivsust.
 
-### 6. Analüüsi piirangud
+#### 6. Analüüsi piirangud
 
 Analüüsis kasutatud andmed ei võimaldanud otseselt siduda iga ostu konkreetse turunduskampaania või reklaamiga. Klientide liigitamine põhines nende veebilogides tuvastatud kanalitel.
 
