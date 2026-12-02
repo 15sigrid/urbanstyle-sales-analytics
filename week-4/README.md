@@ -18,7 +18,7 @@ Meeskonna koondraport: [link](https://docs.google.com/presentation/d/1YkMrbr_aHe
 Individuaalsed töökaustad (`week-4/individual/week4_[domeen]_aggregation.sql`)
 - Sigrid Nieländer – [GitHubi link](#)
 - Maarja Valmas – [GitHubi link](#)
-- Marleen Aavere – [GitHubi link]([https://github.com/marleen-aavere/daca-portfolio/blob/main/week-4/team_sales_analytics.md]
+- Marleen Aavere – [GitHubi link][https://github.com/marleen-aavere/daca-portfolio/blob/main/week-4/team_sales_analytics.md]
 - Marje Piirisild – [GitHubi link](#)
 
 ## 4. Kasutatud andmetabelid
