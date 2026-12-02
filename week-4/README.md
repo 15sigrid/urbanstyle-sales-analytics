@@ -4,7 +4,7 @@
 Kristi Tamm (CEO) vajab juhatuse koosolekuks koondnumbreid: keskmine tellimusväärtus, top kategooriad ja müügitrendid. Anna Mets (Marketing Lead) koordineerib tööd, nii et iga domeen (müük, kliendid, inventuur, turundus) annab oma koondandmed. Seekord ei piisa lihtsast SELECT-ist, vaja on GROUP BY, HAVING ja CTE-dega ehitatud ärianalüüse.
 
 ## 2. Grupi esitlus
-Meeskonna koondraport: [link](#)
+Meeskonna koondraport: [link](https://docs.google.com/presentation/d/1YkMrbr_aHex9dxeDiMldX2Ad01wRYJSndMyFpmRTV18/edit?slide=id.p1#slide=id.p1)
 
 ## 3. Grupi liikmed ja tööjaotus
 
@@ -18,7 +18,7 @@ Meeskonna koondraport: [link](#)
 Individuaalsed töökaustad (`week-4/individual/week4_[domeen]_aggregation.sql`)
 - Sigrid Nieländer – [GitHubi link](#)
 - Maarja Valmas – [GitHubi link](#)
-- Marleen Aavere – [GitHubi link](#)
+- Marleen Aavere – [GitHubi link]([https://github.com/marleen-aavere/daca-portfolio/blob/main/week-4/team_sales_analytics.md]
 - Marje Piirisild – [GitHubi link](#)
 
 ## 4. Kasutatud andmetabelid
