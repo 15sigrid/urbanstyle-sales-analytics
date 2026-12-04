@@ -17,7 +17,7 @@ Meeskonna koondraport: [link](https://docs.google.com/presentation/d/1YkMrbr_aHe
 
 Individuaalsed töökaustad 
 - Sigrid Nieländer – [GitHubi link](#)
-- Maarja Valmas – [GitHubi link](#)
+- Maarja Valmas – [GitHubi link](https://github.com/maarjavalmas/daca-portfoolio/tree/main)
 - Marleen Aavere – [GitHubi link](https://github.com/marleen-aavere/daca-portfolio/blob/main/week-4/team_sales_analytics.md)
 - Marje Piirisild – [GitHubi link](https://github.com/marjep1/daca-portfolio/tree/main/portfolio/week-4/Team)
 
@@ -56,19 +56,36 @@ Analüüsis kasutati SQL-päringuid ning järgmisi meetodeid:
 **Ärilised järeldused ja soovitused:** …
 
 ### Roll B – Kliendigruppide analüüs
-**Eesmärk:** Segmenteerida kliendid kulutuse järgi (VIP / Regular / Uus), leida TOP kliendid ja koostada kliendiprofiili kokkuvõte Annale.
+
+**Eesmärk:** Segmenteerida kliendid ostukäibe järgi (VIP / Regular / Uus), leida TOP kliendid ja koostada kliendiprofiili kokkuvõte Annale
 
 **Analüüsi ülesanded:**
-- Kliendigruppide analüüs CTE ja `CASE WHEN` abil (kliendi kogukulutus ja segment).
-- TOP 10 klienti: `GROUP BY`, `SUM(total_price)`, `HAVING` vähemalt 2 tellimust.
-- Segmentide koondstatistika: klientide arv, keskmine käive ja VIP-klientide arv linnade kaupa.
-- Edasijõudnute tase: kliendi järjestamine linnas (`RANK() OVER (PARTITION BY city ...)`).
+- Kliendigruppide analüüs CTE ja `CASE WHEN` abil (kliendi kogukulutus ja segment)
+- TOP 10 klienti: `GROUP BY`, `SUM(total_price)`, `HAVING` vähemalt 2 tellimust
+- Segmentide koondstatistika: klientide arv, keskmine käive ja VIP-klientide arv linnade kaupa
+- Edasijõudnute tase: kliendi järjestamine linnas (`RANK() OVER (PARTITION BY city ...)`)
 
-**Väljund:** 3 SQL päringut + kokkuvõtlik tabel (segmentide jaotus + peamised leiud).
+**Väljund:** 3 SQL-päringut + kokkuvõtlik tabel (segmentide jaotus + peamised leiud)
 
-**Analüüsi tulemused:** …
+**Analüüsi tulemused:**
 
-**Ärilised järeldused ja soovitused:** …
+Analüüsisin 2551 ostnud klienti mis moodustas umbes 81% kõigist 3150 kliendist. Kliendid jagunesid kolme segmenti:
+
+| Segment | Klientide arv | Osakaal | Keskmine kogukäive |
+|---|---:|---:|---:|
+| VIP | 93 | 3,6% | 6114,88 € |
+| Regular | 1629 | 63,9% | 1129,68 € |
+| Uus | 829 | 32,5% | 257,90 € |
+
+TOP 10 suurima ostukäibega kliendi seast oli kõige suurema kogukäibega Tiina Pärn Tartust, kelle ostude summa oli 27 668,02 €. Ta oli teinud kokku 73 ostu.
+
+VIP-kliente oli kõige rohkem Tallinnas (29), sellele järgnesid Tartu (21) ja Pärnu (17).
+
+**Ärilised järeldused ja soovitused:**
+
+Kuigi VIP-kliente oli ainult 3,6% ostnud klientidest, oli nende keskmine kogukäive teistest segmentidest palju suurem. See näitab, et VIP-kliendid on ettevõtte jaoks oluline kliendigrupp.
+
+UrbanStyle võiks rohkem tähelepanu pöörata VIP-klientide hoidmisele, pakkudes neile näiteks personaalseid pakkumisi ja soodustusi. Samuti võiks proovida Regular-kliente rohkem ostma saada, et nad jõuaksid VIP-segmenti.
 
 ### Roll C – Inventuuristatistika
 **Eesmärk:** Analüüsida tootekategooriaid, laoseisu ning müüdud vs laos suhteid, et leida probleemsed kategooriad.
