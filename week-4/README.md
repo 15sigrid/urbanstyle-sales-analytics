@@ -15,7 +15,7 @@ Meeskonna koondraport: [link](https://docs.google.com/presentation/d/1YkMrbr_aHe
 | Marleen Aavere | Roll C | Inventuuristatistika |
 | Marje Piirisild | Roll D | Turunduskampaaniate ROI |
 
-Individuaalsed töökaustad (`week-4/individual/week4_[domeen]_aggregation.sql`)
+Individuaalsed töökaustad 
 - Sigrid Nieländer – [GitHubi link](#)
 - Maarja Valmas – [GitHubi link](#)
 - Marleen Aavere – [GitHubi link](https://github.com/marleen-aavere/daca-portfolio/blob/main/week-4/team_sales_analytics.md)
@@ -226,12 +226,12 @@ Seega kirjeldavad analüüsi tulemused turunduskanalitega seotud müügitulu ja 
 
 
 ## 7. Ärilised soovitused
-**Soovitus Annale (ja Kristile):** …
+**Soovitus Annale (ja Kristile):** 
+- Suurenda Google Adsi ja Instagrammi turunduse osakaalu
+- Mõista paremini mitme turunduskanali koosmõju
+- Paranda turunduskanalite tegeliku tasuvuse arvutamist
 
-**Suurim üllatus:** …
-
-**Puuduvad andmed:** …
+**Suurim üllatus:** 88,2% VIP klientidest (82 klienti 93-st) olid veebilogide põhjal kokku puutunud mitme turunduskanaliga
 
 ## 8. AI kasutamine
-[1–2 lauset, kuidas AI aitas sel nädalal. Nt: „Kasutasin Claude'i CTE päringu debug'imiseks. AI leidis puuduva GROUP BY klausli.“]
-ChatGPT abistas SQL-päringute koostamisel ja kontrollimisel, andmete analüüsimisel ning tulemuste tõlgendamisel, järelduste sõnastamisel ja turundussoovituste väljatöötamisel.
+ChatGPT ja Claude abistas SQL-päringute koostamisel ja kontrollimisel, andmete analüüsimisel ning tulemuste tõlgendamisel, järelduste sõnastamisel ja turundussoovituste väljatöötamisel.
