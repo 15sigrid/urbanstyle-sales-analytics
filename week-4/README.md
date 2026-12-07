@@ -16,7 +16,7 @@ Meeskonna koondraport: [link](https://docs.google.com/presentation/d/1YkMrbr_aHe
 | Marje Piirisild | Roll D | Turunduskampaaniate ROI |
 
 Individuaalsed töökaustad 
-- Sigrid Nieländer – [GitHubi link](#)
+- Sigrid Nieländer – [GitHubi link](https://github.com/15sigrid/data-analyst-portfolio/tree/main/week-4)
 - Maarja Valmas – [GitHubi link](https://github.com/maarjavalmas/daca-portfoolio/tree/main)
 - Marleen Aavere – [GitHubi link](https://github.com/marleen-aavere/daca-portfolio/blob/main/week-4/team_sales_analytics.md)
 - Marje Piirisild – [GitHubi link](https://github.com/marjep1/daca-portfolio/tree/main/portfolio/week-4/Team)
@@ -51,9 +51,19 @@ Analüüsis kasutati SQL-päringuid ning järgmisi meetodeid:
 
 **Väljund:** 3 SQL päringut + kokkuvõtlik tabel (peamised leiud 3–5 lauses).
 
-**Analüüsi tulemused:** …
+**Analüüsi tulemused:**
+- Periood: 2024 (viimane täisaasta). Juhendi päring andis 21 kuud, kuna andmetes on 32 vigase tuleviku kuupäevaga müüki (2025-12…2026-06) – need jäid analüüsist välja.
+- 2024 käive **1 470 358 €** · **5 137 tellimust** · keskmine tellimus **286,23 €**.
+- Parim kuu **detsember** (170 623 €, +54,3% novembrist), halvim **jaanuar** (85 619 €, −33,7% detsembrist).
+- Detsember 2024 vs detsember 2023: **+41 519 € (+32,2%)**.
+- Suurimad langused: jaanuar −33,7%, september −24,6%, november −13,4%.
+- TOP 3 kategooriat 2024: meeste riided 389 739 €, jalanõud 379 576 €, naiste riided 342 065 € – kokku ~76% käibest.
 
-**Ärilised järeldused ja soovitused:** …
+**Ärilised järeldused ja soovitused:**
+- Müük on tugevalt hooajaline: tõus kevadel, stabiilne suvi, kõikuv sügis ja tipp detsembris. Jaanuari ja septembri langused on tõenäoliselt hooajalised, mitte probleemi märk.
+- Novembri müük langes 13% vaatamata Black Fridayle – soovitus: uurida kampaaniate mõju (`promotions` tabel).
+- Detsembri tipuks tasub varud ja töötajad varakult planeerida – detsembri käive kasvas aastaga 32%.
+- Enne juhatuse raportit tuleb kuupäevavead parandada, muidu näitavad trendid vigaseid langusi.
 
 ### Roll B – Kliendigruppide analüüs
 
