@@ -53,6 +53,27 @@ Iga rolli tulemused esitatakse diagrammide ja lühikeste äritõlgendustena. Mee
 
 ### Roll D – Investor
 *Lisa siia koondvaate ekraanipilt ja kokkuvõte.*
+### Roll D – Investor
+
+![Investori koondvaade](https://github.com/marleen-aavere/daca-portfolio/blob/main/week-5/images/rollD_investori_koondvaade.png?raw=true)
+
+**Koondvaade** võtab ühele ekraanile kokku UrbanStyle'i peamised näitajad ja kolme rolli (A, B, C) leiud.
+
+**KPI-d:**
+- Kogutulu: **2,91 M EUR**
+- Aastane kasv 2024 vs 2023: **+19%**
+- Aktiivsed kliendid: **2 551**
+- Keskmine tellimus: **287,53 EUR**
+
+**Diagrammid:** müügitulu kuude ja aastate lõikes (ainult täisaastad 2023 ja 2024), müügikanalite võrdlus (pood ja online) ning müük kaupluste lõikes.
+
+**Kokkuvõte investorile:**
+- UrbanStyle kasvas 2024. aastal 19% võrreldes 2023-ga, tugevaim kuu oli detsember (~170 000 EUR).
+- Parim kanal on pood (65% müügist), kauplustest suurim on Tallinn (1,1 M EUR).
+
+**Soovitus:** kasvatada online-müüki, mis on juba Tallinna poega peaaegu samal tasemel, ja toetada Tartu ning Pärnu kasvu.
+
+**Githubi link:** [Marleeni README](https://github.com/marleen-aavere/daca-portfolio/tree/main/week-5)
 
 ## Meeskonna ühine kokkuvõte
 
