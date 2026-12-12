@@ -55,7 +55,7 @@ KPI-d
 
 Peamised järeldused
 
-- Müügitulu kasv: 2024. aasta müügitulu oli ligikaudu 1,5 mlj eurot, võrreldes 2023. aasta 1,2 mlj euroga. Kasv oli ligikaudu 0,2 mlj eurot ehk 19,1%.
+- Müügitulu kasv: 2024. aasta müügitulu oli ligikaudu 1,5 mln eurot, võrreldes 2023. aasta 1,2 mln euroga. Kasv oli ligikaudu 0,2 mln eurot ehk 19,1%.
 - Detsembri müügiedu: Detsember on üks silmapaistvamaid kuid. See viitab tugevale hooajalisele nõudlusele aasta lõpus.
 - Uute klientide arv: Uute klientide lisandumine on aastate lõikes olnud stabiilne.
 - Kliendibaasi struktuur: 40% klientidest ei kuulu ühegi lojaalsustaseme alla
