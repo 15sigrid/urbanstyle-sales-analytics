@@ -44,7 +44,7 @@ Iga rolli tulemused esitatakse diagrammide ja lühikeste äritõlgendustena. Mee
 
 ### Roll A – CEO
 
-*Lisa siia diagrammide ekraanipildid ja peamised järeldused.*
+portfolio/week-5/dashboard.png
 
 KPI-d
 
