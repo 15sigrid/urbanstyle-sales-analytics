@@ -46,10 +46,10 @@ Iga rolli tulemused esitatakse diagrammide ja lühikeste äritõlgendustena. Mee
 
 *Lisa siia diagrammide ekraanipildid ja peamised järeldused.*
 
-Peamised KPI-d
+KPI-d
 
 - 2024. aasta müügitulu: 1,5 mln € (+19% võrreldes 2023. aastaga)
-- 2024. aasta klientide arv: 2,9 tuhat (+26% võrreldes 2023. aastaga)
+- 2024. aasta. klientide arv: 2,9 tuhat (+26% võrreldes 2023. aastaga)
 - Tehingute arv: 9,4 tuhat
 - Keskmine tehinguväärtus: 287,4 €
 
