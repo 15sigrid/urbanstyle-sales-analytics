@@ -46,6 +46,10 @@ Iga rolli tulemused esitatakse diagrammide ja lühikeste äritõlgendustena. Mee
 
 !https://github.com/marjep1/daca-portfolio/blob/main/portfolio/week-5/dashboard.png
 
+**See on paks kiri**
+
+See on tavaline tekst.
+
 KPI-d
 
 - 2024 müügitulu: 1,5 mln € (+19% võrreldes 2023. aastaga)
