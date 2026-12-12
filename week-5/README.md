@@ -48,24 +48,24 @@ Iga rolli tulemused esitatakse diagrammide ja lühikeste äritõlgendustena. Mee
 
 KPI-d
 
-- 2024. aasta müügitulu: 1,5 mln € (+19% võrreldes 2023. aastaga)
-- 2024. aasta. klientide arv: 2,9 tuhat (+26% võrreldes 2023. aastaga)
+- 2024 müügitulu: 1,5 mln € (+19% võrreldes 2023. aastaga)
+- 2024 klientide arv: 2,9 tuhat (+26% võrreldes 2023. aastaga)
 - Tehingute arv: 9,4 tuhat
 - Keskmine tehinguväärtus: 287,4 €
 
 Peamised järeldused
 
-- Müügitulu kasv: 2024. aasta müügitulu oli ligikaudu 1,47 miljonit eurot, võrreldes 2023. aasta 1,23 miljoni euroga. Kasv oli ligikaudu 235 600 eurot ehk 19,1%.
-- Detsembri müügiedu: Detsember on müügitulu graafikul üks silmapaistvamaid kuid. See viitab tugevale hooajalisele nõudlusele aasta lõpus.
-- Uute klientide arv: Uute klientide lisandumine on aastate lõikes olnud suhteliselt stabiilne. 2024. aastal oli näha klientide arvu kasvu võrreldes eelneva aastaga.
-- Kliendibaasi struktuur: Kliendid jagunevad nelja lojaalsustaseme vahel – Bronze, Silver, Gold ja Platinum. See annab võimaluse hinnata, kui suur osa kliendibaasist kuulub kõrgematesse lojaalsussegmentidesse.
+- Müügitulu kasv: 2024. aasta müügitulu oli ligikaudu 1,5 mlj eurot, võrreldes 2023. aasta 1,2 mlj euroga. Kasv oli ligikaudu 0,2 mlj eurot ehk 19,1%.
+- Detsembri müügiedu: Detsember on üks silmapaistvamaid kuid. See viitab tugevale hooajalisele nõudlusele aasta lõpus.
+- Uute klientide arv: Uute klientide lisandumine on aastate lõikes olnud stabiilne.
+- Kliendibaasi struktuur: 40% klientidest ei kuulu ühegi lojaalsustaseme alla
 
 Soovitused
 
-- Säilitada müügitulu kasv: Analüüsida, millised müügikanalid, tootekategooriad ja kampaaniad panustasid 2024. aasta 19,1% müügitulu kasvu, ning kasutada edukamaid praktikaid edaspidises müügistrateegias.
-- Kasutada detsembri müügipotentsiaali: Planeerida aasta lõpu kampaaniad, varude tasemed ja turundustegevused varakult, et kasutada ära detsembris suurenevat nõudlust.
-- Suurendada uute klientide arvu: Analüüsida uute klientide hankimise võimalusi ning hinnata, millised turundustegevused aitavad kasvatada kliendibaasi.
-- Tugevdada kliendilojaalsust: Analüüsida lojaalsustasemete jaotust ning kavandada tegevusi, mis motiveeriksid kliente liikuma kõrgematele lojaalsustasemetele.
+- Säilitada müügitulu kasv
+- Kasutada detsembri müügipotentsiaali
+- Suurendada uute klientide arvu ja hoida olemasolevaid
+- Tugevdada kliendilojaalsust
 
 ### Roll B – Turundus
 *Lisa siia diagrammide ekraanipildid ja peamised järeldused.*
