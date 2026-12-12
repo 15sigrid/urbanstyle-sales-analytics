@@ -44,7 +44,7 @@ Iga rolli tulemused esitatakse diagrammide ja lühikeste äritõlgendustena. Mee
 
 ### Roll A – CEO
 
-**https://github.com/marjep1/daca-portfolio/blob/main/portfolio/week-5/dashboard.png
+https://github.com/marjep1/daca-portfolio/blob/main/portfolio/week-5/dashboard.png
 
 KPI-d
 
