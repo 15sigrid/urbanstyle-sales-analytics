@@ -10,10 +10,10 @@ Meeskonna ühisesitlus: [UrbanStyle nädal 6 – Sales Analytics](https://docs.g
 
 | Roll | Müügikoht | Liige |
 |---|---|---|
-| A | Tallinna kauplus | [nimi] |
-| B | Tartu kauplus | [nimi] |
+| A | Tallinna kauplus | Marleen Aavere |
+| B | Tartu kauplus | Marje Piirsild |
 | C | Pärnu kauplus | Sigrid Nieländer |
-| D | E-pood | [nimi] |
+| D | E-pood | Maarja Valmas |
 
 ## Roll A: Tallinna kauplus
 
@@ -35,6 +35,3 @@ Pärnu on UrbanStyle'i väikseim kauplus (15% kaupluste tulust, 288 455 €). Su
 
 [3–4 lauset: mida 4 müügikohta koos näitavad ja meeskonna peamine soovitus]
 
-## AI kasutamine
-
-[1–2 lauset meeskonna nimel]
