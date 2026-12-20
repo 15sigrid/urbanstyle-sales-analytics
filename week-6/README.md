@@ -17,7 +17,12 @@ Meeskonna ühisesitlus: [UrbanStyle nädal 6 – Sales Analytics](https://docs.g
 
 ## Roll A: Tallinna kauplus
 
-[2–3 lauset: peamine leid ja soovitus]
+- Käive: Tallinn tõi 2023–2024 kokku **1,09 M €** ja kasvas 2024. aastal **+11%** võrreldes 2023. aastaga. Tellimusi oli 3 801, keskmine tellimus 287 €.
+- Tipp: detsember 2024 oli perioodi tugevaim kuu (**~64 K €, +40% vs 2023**), tõenäoliselt jõulumüügi tõttu.
+- Madalseis: veebruar 2023 ja 2024 (**~30 K € ja ~31 K €**) ning mõlemal aastal jäävad alla keskmise kuukäibe (**~42 K €**).
+- Tooted: TOP 5 annavad kokku **~49 K €**, mis on vaid **~4,5%** Tallinna käibest, ükski toode ei domineeri.
+- Kliendid: **~40%** klientidest (713 kliendist 1 789-st) on lojaalsustasemeta.
+- Soovitus: jätkata jõulueelse kampaaniaga ja varuda piisavalt kaupa, katta veebruari ja septembri madalseisud kategooriapõhiste kampaaniatega, juhtida sortimenti kategooria tasemel ning täiendada tasemeta klientide andmeid ja kutsuda nad lojaalsusprogrammi hüvedega.
 
 ## Roll B: Tartu kauplus
 
