@@ -34,7 +34,9 @@ Pärnu on UrbanStyle'i väikseim kauplus (15% kaupluste tulust, 288 455 €). Su
 
 ## Roll D: E-pood
 
-[2–3 lauset: peamine leid ja soovitus]
+## Roll D: E-pood
+
+E-poe käive oli 2024. aastal 536210 € mis moodustas 36,47% ettevõtte kogukäibest. Võrreldes 2023. aastaga kasvas e-poe käive 37,85% ja tellimuste arv 39,74%, kuid keskmine tellimuse väärtus langes 1,35%. Suurim kuukäive oli detsembris (ligikaudu 64700 €) ning oktoobris ületas e-poe osakaal 40%. Soovitus: pöörata rohkem tähelepanu populaarsematele toodetele ning proovida suurendada keskmist tellimuse väärtust näiteks komplektpakkumiste ja lisatoodete soovitamise abil.
 
 ## Koondvaade
 
